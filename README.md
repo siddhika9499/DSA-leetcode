@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0482-license-key-formatting](https://github.com/siddhika9499/DSA-leetcode/tree/master/0482-license-key-formatting) |
 | [0500-keyboard-row](https://github.com/siddhika9499/DSA-leetcode/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/siddhika9499/DSA-leetcode/tree/master/0504-base-7) |
+| [0514-freedom-trail](https://github.com/siddhika9499/DSA-leetcode/tree/master/0514-freedom-trail) |
 | [0520-detect-capital](https://github.com/siddhika9499/DSA-leetcode/tree/master/0520-detect-capital) |
 | [0551-student-attendance-record-i](https://github.com/siddhika9499/DSA-leetcode/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/siddhika9499/DSA-leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0463-island-perimeter](https://github.com/siddhika9499/DSA-leetcode/tree/master/0463-island-perimeter) |
 | [0472-concatenated-words](https://github.com/siddhika9499/DSA-leetcode/tree/master/0472-concatenated-words) |
+| [0514-freedom-trail](https://github.com/siddhika9499/DSA-leetcode/tree/master/0514-freedom-trail) |
 | [0543-diameter-of-binary-tree](https://github.com/siddhika9499/DSA-leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/siddhika9499/DSA-leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/siddhika9499/DSA-leetcode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/siddhika9499/DSA-leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0449-serialize-and-deserialize-bst](https://github.com/siddhika9499/DSA-leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0463-island-perimeter](https://github.com/siddhika9499/DSA-leetcode/tree/master/0463-island-perimeter) |
+| [0514-freedom-trail](https://github.com/siddhika9499/DSA-leetcode/tree/master/0514-freedom-trail) |
 | [3310-remove-methods-from-project](https://github.com/siddhika9499/DSA-leetcode/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
 |  |
@@ -366,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/siddhika9499/DSA-leetcode/tree/master/0474-ones-and-zeroes) |
 | [0486-predict-the-winner](https://github.com/siddhika9499/DSA-leetcode/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/siddhika9499/DSA-leetcode/tree/master/0494-target-sum) |
+| [0514-freedom-trail](https://github.com/siddhika9499/DSA-leetcode/tree/master/0514-freedom-trail) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/siddhika9499/DSA-leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0746-min-cost-climbing-stairs](https://github.com/siddhika9499/DSA-leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/siddhika9499/DSA-leetcode/tree/master/0877-stone-game) |
