@@ -580,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0401-binary-watch](https://github.com/siddhika9499/DSA-leetcode/tree/master/0401-binary-watch) |
+| [0461-hamming-distance](https://github.com/siddhika9499/DSA-leetcode/tree/master/0461-hamming-distance) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/siddhika9499/DSA-leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/siddhika9499/DSA-leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/siddhika9499/DSA-leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
