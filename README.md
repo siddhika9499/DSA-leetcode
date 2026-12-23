@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/siddhika9499/DSA-leetcode/tree/master/0494-target-sum) |
 | [0495-teemo-attacking](https://github.com/siddhika9499/DSA-leetcode/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/siddhika9499/DSA-leetcode/tree/master/0496-next-greater-element-i) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/siddhika9499/DSA-leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0561-array-partition](https://github.com/siddhika9499/DSA-leetcode/tree/master/0561-array-partition) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/siddhika9499/DSA-leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0605-can-place-flowers](https://github.com/siddhika9499/DSA-leetcode/tree/master/0605-can-place-flowers) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/siddhika9499/DSA-leetcode/tree/master/0456-132-pattern) |
 | [0475-heaters](https://github.com/siddhika9499/DSA-leetcode/tree/master/0475-heaters) |
 | [0493-reverse-pairs](https://github.com/siddhika9499/DSA-leetcode/tree/master/0493-reverse-pairs) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/siddhika9499/DSA-leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0658-find-k-closest-elements](https://github.com/siddhika9499/DSA-leetcode/tree/master/0658-find-k-closest-elements) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/siddhika9499/DSA-leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/siddhika9499/DSA-leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -516,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/siddhika9499/DSA-leetcode/tree/master/0238-product-of-array-except-self) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/siddhika9499/DSA-leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/siddhika9499/DSA-leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [1004-max-consecutive-ones-iii](https://github.com/siddhika9499/DSA-leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1140-stone-game-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/1140-stone-game-ii) |
 | [1872-stone-game-viii](https://github.com/siddhika9499/DSA-leetcode/tree/master/1872-stone-game-viii) |
@@ -560,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0479-largest-palindrome-product](https://github.com/siddhika9499/DSA-leetcode/tree/master/0479-largest-palindrome-product) |
 | [0486-predict-the-winner](https://github.com/siddhika9499/DSA-leetcode/tree/master/0486-predict-the-winner) |
 | [0492-construct-the-rectangle](https://github.com/siddhika9499/DSA-leetcode/tree/master/0492-construct-the-rectangle) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/siddhika9499/DSA-leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0504-base-7](https://github.com/siddhika9499/DSA-leetcode/tree/master/0504-base-7) |
 | [0877-stone-game](https://github.com/siddhika9499/DSA-leetcode/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/siddhika9499/DSA-leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -837,6 +841,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/siddhika9499/DSA-leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0456-132-pattern](https://github.com/siddhika9499/DSA-leetcode/tree/master/0456-132-pattern) |
 | [0493-reverse-pairs](https://github.com/siddhika9499/DSA-leetcode/tree/master/0493-reverse-pairs) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/siddhika9499/DSA-leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Euler's Totient Function
 |  |
 | ------- |
@@ -857,10 +862,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/siddhika9499/DSA-leetcode/tree/master/0384-shuffle-an-array) |
 | [0470-implement-rand10-using-rand7](https://github.com/siddhika9499/DSA-leetcode/tree/master/0470-implement-rand10-using-rand7) |
 | [0478-generate-random-point-in-a-circle](https://github.com/siddhika9499/DSA-leetcode/tree/master/0478-generate-random-point-in-a-circle) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/siddhika9499/DSA-leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Reservoir Sampling
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/siddhika9499/DSA-leetcode/tree/master/0382-linked-list-random-node) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/siddhika9499/DSA-leetcode/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 ## Sweep Line
 |  |
 | ------- |
