@@ -601,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/siddhika9499/DSA-leetcode/tree/master/0139-word-break) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/siddhika9499/DSA-leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0212-word-search-ii) |
+| [0440-k-th-smallest-in-lexicographical-order](https://github.com/siddhika9499/DSA-leetcode/tree/master/0440-k-th-smallest-in-lexicographical-order) |
 | [0692-top-k-frequent-words](https://github.com/siddhika9499/DSA-leetcode/tree/master/0692-top-k-frequent-words) |
 ## Counting Sort
 |  |
