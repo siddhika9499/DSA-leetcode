@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/siddhika9499/DSA-leetcode/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/siddhika9499/DSA-leetcode/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/siddhika9499/DSA-leetcode/tree/master/0475-heaters) |
+| [0477-total-hamming-distance](https://github.com/siddhika9499/DSA-leetcode/tree/master/0477-total-hamming-distance) |
 | [0480-sliding-window-median](https://github.com/siddhika9499/DSA-leetcode/tree/master/0480-sliding-window-median) |
 | [0486-predict-the-winner](https://github.com/siddhika9499/DSA-leetcode/tree/master/0486-predict-the-winner) |
 | [0561-array-partition](https://github.com/siddhika9499/DSA-leetcode/tree/master/0561-array-partition) |
@@ -539,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/siddhika9499/DSA-leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0470-implement-rand10-using-rand7](https://github.com/siddhika9499/DSA-leetcode/tree/master/0470-implement-rand10-using-rand7) |
+| [0477-total-hamming-distance](https://github.com/siddhika9499/DSA-leetcode/tree/master/0477-total-hamming-distance) |
 | [0486-predict-the-winner](https://github.com/siddhika9499/DSA-leetcode/tree/master/0486-predict-the-winner) |
 | [0504-base-7](https://github.com/siddhika9499/DSA-leetcode/tree/master/0504-base-7) |
 | [0877-stone-game](https://github.com/siddhika9499/DSA-leetcode/tree/master/0877-stone-game) |
@@ -612,6 +614,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/siddhika9499/DSA-leetcode/tree/master/0461-hamming-distance) |
 | [0473-matchsticks-to-square](https://github.com/siddhika9499/DSA-leetcode/tree/master/0473-matchsticks-to-square) |
 | [0476-number-complement](https://github.com/siddhika9499/DSA-leetcode/tree/master/0476-number-complement) |
+| [0477-total-hamming-distance](https://github.com/siddhika9499/DSA-leetcode/tree/master/0477-total-hamming-distance) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/siddhika9499/DSA-leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/siddhika9499/DSA-leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/siddhika9499/DSA-leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
