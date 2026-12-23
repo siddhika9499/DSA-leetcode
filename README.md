@@ -1007,4 +1007,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3451-find-invalid-ip-addresses](https://github.com/siddhika9499/DSA-leetcode/tree/master/3451-find-invalid-ip-addresses) |
 | [3475-dna-pattern-recognition](https://github.com/siddhika9499/DSA-leetcode/tree/master/3475-dna-pattern-recognition) |
 | [3482-analyze-organization-hierarchy](https://github.com/siddhika9499/DSA-leetcode/tree/master/3482-analyze-organization-hierarchy) |
+| [3521-find-product-recommendation-pairs](https://github.com/siddhika9499/DSA-leetcode/tree/master/3521-find-product-recommendation-pairs) |
 <!---LeetCode Topics End-->
