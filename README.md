@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/siddhika9499/DSA-leetcode/tree/master/0198-house-robber) |
 | [0212-word-search-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0212-word-search-ii) |
 | [0213-house-robber-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0213-house-robber-ii) |
+| [0216-combination-sum-iii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0216-combination-sum-iii) |
 | [0221-maximal-square](https://github.com/siddhika9499/DSA-leetcode/tree/master/0221-maximal-square) |
 | [0347-top-k-frequent-elements](https://github.com/siddhika9499/DSA-leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/siddhika9499/DSA-leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/siddhika9499/DSA-leetcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0052-n-queens-ii) |
 | [0212-word-search-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0212-word-search-ii) |
+| [0216-combination-sum-iii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/siddhika9499/DSA-leetcode/tree/master/0257-binary-tree-paths) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/siddhika9499/DSA-leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/siddhika9499/DSA-leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
