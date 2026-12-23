@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/siddhika9499/DSA-leetcode/tree/master/0384-shuffle-an-array) |
 | [0391-perfect-rectangle](https://github.com/siddhika9499/DSA-leetcode/tree/master/0391-perfect-rectangle) |
 | [0396-rotate-function](https://github.com/siddhika9499/DSA-leetcode/tree/master/0396-rotate-function) |
+| [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
 | [0413-arithmetic-slices](https://github.com/siddhika9499/DSA-leetcode/tree/master/0413-arithmetic-slices) |
 | [0455-assign-cookies](https://github.com/siddhika9499/DSA-leetcode/tree/master/0455-assign-cookies) |
 | [0480-sliding-window-median](https://github.com/siddhika9499/DSA-leetcode/tree/master/0480-sliding-window-median) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0385-mini-parser](https://github.com/siddhika9499/DSA-leetcode/tree/master/0385-mini-parser) |
 | [0394-decode-string](https://github.com/siddhika9499/DSA-leetcode/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/siddhika9499/DSA-leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
 | [0412-fizz-buzz](https://github.com/siddhika9499/DSA-leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/siddhika9499/DSA-leetcode/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/siddhika9499/DSA-leetcode/tree/master/0434-number-of-segments-in-a-string) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/siddhika9499/DSA-leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0337-house-robber-iii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0337-house-robber-iii) |
 | [0385-mini-parser](https://github.com/siddhika9499/DSA-leetcode/tree/master/0385-mini-parser) |
+| [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
 | [0543-diameter-of-binary-tree](https://github.com/siddhika9499/DSA-leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/siddhika9499/DSA-leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/siddhika9499/DSA-leetcode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
@@ -219,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/siddhika9499/DSA-leetcode/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/siddhika9499/DSA-leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/siddhika9499/DSA-leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
 | [3310-remove-methods-from-project](https://github.com/siddhika9499/DSA-leetcode/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
 |  |
@@ -607,6 +611,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/siddhika9499/DSA-leetcode/tree/master/0133-clone-graph) |
 | [0210-course-schedule-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0210-course-schedule-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/siddhika9499/DSA-leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
 | [3310-remove-methods-from-project](https://github.com/siddhika9499/DSA-leetcode/tree/master/3310-remove-methods-from-project) |
 ## Quicksort
 |  |
@@ -699,6 +704,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/siddhika9499/DSA-leetcode/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
 ## Ordered Set
 |  |
 | ------- |
@@ -730,4 +736,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0391-perfect-rectangle](https://github.com/siddhika9499/DSA-leetcode/tree/master/0391-perfect-rectangle) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
