@@ -1004,4 +1004,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0626-exchange-seats](https://github.com/siddhika9499/DSA-leetcode/tree/master/0626-exchange-seats) |
 | [0627-swap-sex-of-employees](https://github.com/siddhika9499/DSA-leetcode/tree/master/0627-swap-sex-of-employees) |
 | [3421-find-students-who-improved](https://github.com/siddhika9499/DSA-leetcode/tree/master/3421-find-students-who-improved) |
+| [3451-find-invalid-ip-addresses](https://github.com/siddhika9499/DSA-leetcode/tree/master/3451-find-invalid-ip-addresses) |
 <!---LeetCode Topics End-->
