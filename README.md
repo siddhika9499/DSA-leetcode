@@ -998,4 +998,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/siddhika9499/DSA-leetcode/tree/master/0523-continuous-subarray-sum) |
+## Database
+|  |
+| ------- |
+| [0626-exchange-seats](https://github.com/siddhika9499/DSA-leetcode/tree/master/0626-exchange-seats) |
 <!---LeetCode Topics End-->
