@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/siddhika9499/DSA-leetcode/tree/master/0463-island-perimeter) |
 | [0472-concatenated-words](https://github.com/siddhika9499/DSA-leetcode/tree/master/0472-concatenated-words) |
+| [0473-matchsticks-to-square](https://github.com/siddhika9499/DSA-leetcode/tree/master/0473-matchsticks-to-square) |
 | [0480-sliding-window-median](https://github.com/siddhika9499/DSA-leetcode/tree/master/0480-sliding-window-median) |
 | [0486-predict-the-winner](https://github.com/siddhika9499/DSA-leetcode/tree/master/0486-predict-the-winner) |
 | [0561-array-partition](https://github.com/siddhika9499/DSA-leetcode/tree/master/0561-array-partition) |
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0466-count-the-repetitions](https://github.com/siddhika9499/DSA-leetcode/tree/master/0466-count-the-repetitions) |
 | [0467-unique-substrings-in-wraparound-string](https://github.com/siddhika9499/DSA-leetcode/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/siddhika9499/DSA-leetcode/tree/master/0472-concatenated-words) |
+| [0473-matchsticks-to-square](https://github.com/siddhika9499/DSA-leetcode/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/siddhika9499/DSA-leetcode/tree/master/0486-predict-the-winner) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/siddhika9499/DSA-leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0746-min-cost-climbing-stairs](https://github.com/siddhika9499/DSA-leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/siddhika9499/DSA-leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0357-count-numbers-with-unique-digits](https://github.com/siddhika9499/DSA-leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0401-binary-watch](https://github.com/siddhika9499/DSA-leetcode/tree/master/0401-binary-watch) |
+| [0473-matchsticks-to-square](https://github.com/siddhika9499/DSA-leetcode/tree/master/0473-matchsticks-to-square) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/siddhika9499/DSA-leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/siddhika9499/DSA-leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Heap (Priority Queue)
@@ -600,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0401-binary-watch](https://github.com/siddhika9499/DSA-leetcode/tree/master/0401-binary-watch) |
 | [0461-hamming-distance](https://github.com/siddhika9499/DSA-leetcode/tree/master/0461-hamming-distance) |
+| [0473-matchsticks-to-square](https://github.com/siddhika9499/DSA-leetcode/tree/master/0473-matchsticks-to-square) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/siddhika9499/DSA-leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/siddhika9499/DSA-leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/siddhika9499/DSA-leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -871,4 +875,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/siddhika9499/DSA-leetcode/tree/master/0470-implement-rand10-using-rand7) |
+## Bitmask
+|  |
+| ------- |
+| [0473-matchsticks-to-square](https://github.com/siddhika9499/DSA-leetcode/tree/master/0473-matchsticks-to-square) |
 <!---LeetCode Topics End-->
