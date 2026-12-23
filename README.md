@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/siddhika9499/DSA-leetcode/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/siddhika9499/DSA-leetcode/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/siddhika9499/DSA-leetcode/tree/master/0474-ones-and-zeroes) |
+| [0475-heaters](https://github.com/siddhika9499/DSA-leetcode/tree/master/0475-heaters) |
 | [0480-sliding-window-median](https://github.com/siddhika9499/DSA-leetcode/tree/master/0480-sliding-window-median) |
 | [0486-predict-the-winner](https://github.com/siddhika9499/DSA-leetcode/tree/master/0486-predict-the-winner) |
 | [0561-array-partition](https://github.com/siddhika9499/DSA-leetcode/tree/master/0561-array-partition) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/siddhika9499/DSA-leetcode/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/siddhika9499/DSA-leetcode/tree/master/0457-circular-array-loop) |
 | [0466-count-the-repetitions](https://github.com/siddhika9499/DSA-leetcode/tree/master/0466-count-the-repetitions) |
+| [0475-heaters](https://github.com/siddhika9499/DSA-leetcode/tree/master/0475-heaters) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0658-find-k-closest-elements](https://github.com/siddhika9499/DSA-leetcode/tree/master/0658-find-k-closest-elements) |
 | [0844-backspace-string-compare](https://github.com/siddhika9499/DSA-leetcode/tree/master/0844-backspace-string-compare) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/siddhika9499/DSA-leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/siddhika9499/DSA-leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0456-132-pattern](https://github.com/siddhika9499/DSA-leetcode/tree/master/0456-132-pattern) |
+| [0475-heaters](https://github.com/siddhika9499/DSA-leetcode/tree/master/0475-heaters) |
 | [0658-find-k-closest-elements](https://github.com/siddhika9499/DSA-leetcode/tree/master/0658-find-k-closest-elements) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/siddhika9499/DSA-leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/siddhika9499/DSA-leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -472,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/siddhika9499/DSA-leetcode/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/siddhika9499/DSA-leetcode/tree/master/0472-concatenated-words) |
+| [0475-heaters](https://github.com/siddhika9499/DSA-leetcode/tree/master/0475-heaters) |
 | [0561-array-partition](https://github.com/siddhika9499/DSA-leetcode/tree/master/0561-array-partition) |
 | [0658-find-k-closest-elements](https://github.com/siddhika9499/DSA-leetcode/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/siddhika9499/DSA-leetcode/tree/master/0692-top-k-frequent-words) |
