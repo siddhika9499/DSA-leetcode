@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0385-mini-parser](https://github.com/siddhika9499/DSA-leetcode/tree/master/0385-mini-parser) |
 | [0394-decode-string](https://github.com/siddhika9499/DSA-leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/siddhika9499/DSA-leetcode/tree/master/0402-remove-k-digits) |
+| [0445-add-two-numbers-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0682-baseball-game](https://github.com/siddhika9499/DSA-leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/siddhika9499/DSA-leetcode/tree/master/0844-backspace-string-compare) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/siddhika9499/DSA-leetcode/tree/master/2375-construct-smallest-number-from-di-string) |
@@ -452,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/siddhika9499/DSA-leetcode/tree/master/0147-insertion-sort-list) |
 | [0355-design-twitter](https://github.com/siddhika9499/DSA-leetcode/tree/master/0355-design-twitter) |
 | [0382-linked-list-random-node](https://github.com/siddhika9499/DSA-leetcode/tree/master/0382-linked-list-random-node) |
+| [0445-add-two-numbers-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0445-add-two-numbers-ii) |
 ## Math
 |  |
 | ------- |
@@ -473,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/siddhika9499/DSA-leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/siddhika9499/DSA-leetcode/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/siddhika9499/DSA-leetcode/tree/master/0441-arranging-coins) |
+| [0445-add-two-numbers-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0486-predict-the-winner](https://github.com/siddhika9499/DSA-leetcode/tree/master/0486-predict-the-winner) |
 | [0504-base-7](https://github.com/siddhika9499/DSA-leetcode/tree/master/0504-base-7) |
 | [0877-stone-game](https://github.com/siddhika9499/DSA-leetcode/tree/master/0877-stone-game) |
