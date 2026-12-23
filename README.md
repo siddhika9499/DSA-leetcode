@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/siddhika9499/DSA-leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/siddhika9499/DSA-leetcode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/siddhika9499/DSA-leetcode/tree/master/0051-n-queens) |
+| [0057-insert-interval](https://github.com/siddhika9499/DSA-leetcode/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/siddhika9499/DSA-leetcode/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/siddhika9499/DSA-leetcode/tree/master/0075-sort-colors) |
