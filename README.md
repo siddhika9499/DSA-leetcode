@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0391-perfect-rectangle](https://github.com/siddhika9499/DSA-leetcode/tree/master/0391-perfect-rectangle) |
 | [0396-rotate-function](https://github.com/siddhika9499/DSA-leetcode/tree/master/0396-rotate-function) |
 | [0399-evaluate-division](https://github.com/siddhika9499/DSA-leetcode/tree/master/0399-evaluate-division) |
+| [0403-frog-jump](https://github.com/siddhika9499/DSA-leetcode/tree/master/0403-frog-jump) |
 | [0413-arithmetic-slices](https://github.com/siddhika9499/DSA-leetcode/tree/master/0413-arithmetic-slices) |
 | [0455-assign-cookies](https://github.com/siddhika9499/DSA-leetcode/tree/master/0455-assign-cookies) |
 | [0480-sliding-window-median](https://github.com/siddhika9499/DSA-leetcode/tree/master/0480-sliding-window-median) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0376-wiggle-subsequence](https://github.com/siddhika9499/DSA-leetcode/tree/master/0376-wiggle-subsequence) |
 | [0377-combination-sum-iv](https://github.com/siddhika9499/DSA-leetcode/tree/master/0377-combination-sum-iv) |
 | [0396-rotate-function](https://github.com/siddhika9499/DSA-leetcode/tree/master/0396-rotate-function) |
+| [0403-frog-jump](https://github.com/siddhika9499/DSA-leetcode/tree/master/0403-frog-jump) |
 | [0413-arithmetic-slices](https://github.com/siddhika9499/DSA-leetcode/tree/master/0413-arithmetic-slices) |
 | [0486-predict-the-winner](https://github.com/siddhika9499/DSA-leetcode/tree/master/0486-predict-the-winner) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/siddhika9499/DSA-leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
